@@ -1,0 +1,16 @@
+[
+  {
+    "query_id": "vertical-001",
+    "query_text": "판교 직장인 점심 맛집 추천해줘",
+    "intent": "recommendation",
+    "market": "KR",
+    "region": "pangyo"
+  },
+  {
+    "query_id": "vertical-002",
+    "query_text": "판교에서 조용한 점심 식당 추천해줘",
+    "intent": "recommendation",
+    "market": "KR",
+    "region": "pangyo"
+  }
+]

@@ -1,0 +1,16 @@
+# Copy this file into your project or report workspace and replace the paths.
+# Use project-relative paths when possible.
+
+queue_main: scripts/chatgpt-browseros-queue.py
+collect_main: scripts/chatgpt-browseros-collect.py
+extract_citations: scripts/extract-chatgpt-citations.py
+normalize_citations: scripts/normalize-citation-facts.py
+build_query_summary: scripts/build-query-summary.py
+build_signal_hypotheses: scripts/build-signal-hypotheses.py
+decide_expansion_round: scripts/decide-expansion-round.py
+generate_probes: scripts/generate-falsification-probes.py
+render_report: scripts/render-pangyo-geo-report.py
+
+# Optional. If omitted, reuse queue_main / collect_main for probe batches.
+queue_probes: scripts/chatgpt-browseros-queue.py
+collect_probes: scripts/chatgpt-browseros-collect.py
